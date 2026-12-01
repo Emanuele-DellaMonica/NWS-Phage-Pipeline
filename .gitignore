@@ -1,0 +1,24 @@
+# Raw data
+data/00_fastq/*
+
+# Results
+results/*
+
+#Databases
+databases/*
+
+# Keep directories
+!data/00_fastq/.gitkeep
+!results/.gitkeep
+!databases/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editors
+.vscode/

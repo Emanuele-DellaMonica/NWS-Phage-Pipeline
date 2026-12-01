@@ -1,0 +1,6 @@
+name: phold
+channels:
+  - r
+  - bioconda
+  - conda-forge
+  - defaults
